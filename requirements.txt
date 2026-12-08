@@ -1,0 +1,10 @@
+langgraph
+langchain-google-genai
+mcp<2
+tavily-python
+langsmith
+streamlit
+fastapi
+uvicorn
+python-dotenv
+pydantic
