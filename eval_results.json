@@ -1,0 +1,116 @@
+{
+  "summary": {
+    "model": "gemini-2.5-flash",
+    "topics": 5,
+    "task_success_rate": 0.8,
+    "avg_turns": 1.0,
+    "avg_tokens": 12958.6,
+    "avg_cost_usd": null,
+    "avg_hallucination_rate": 0.2,
+    "avg_hit_rate": 0.8,
+    "avg_seconds": 106.05999999999999
+  },
+  "results": [
+    {
+      "topic": "2026 Enterprise RAG Adoption Status",
+      "hit_rate": 1.0,
+      "hallucination_rate": 0.0,
+      "judge": "llm",
+      "missed_claims": [],
+      "hallucinated_claims": [],
+      "models": [
+        "gemini-3.5-flash-lite"
+      ],
+      "turns": 1,
+      "confidence": 1.0,
+      "input_tokens": 10702,
+      "output_tokens": 2767,
+      "cost_usd": null,
+      "seconds": 139.4,
+      "errors": [],
+      "success": true
+    },
+    {
+      "topic": "MCP protocol overview",
+      "hit_rate": 1.0,
+      "hallucination_rate": 0.0,
+      "judge": "llm",
+      "missed_claims": [],
+      "hallucinated_claims": [],
+      "models": [
+        "gemini-3.5-flash-lite"
+      ],
+      "turns": 1,
+      "confidence": 1.0,
+      "input_tokens": 10109,
+      "output_tokens": 2269,
+      "cost_usd": null,
+      "seconds": 165.7,
+      "errors": [
+        "writer: cited URL not in search results: https://www.getknit.dev/blog/the-future-of-mcp-roadmap-enhancements-and-whats-next"
+      ],
+      "success": true
+    },
+    {
+      "topic": "LangGraph state management",
+      "hit_rate": 1.0,
+      "hallucination_rate": 0.0,
+      "judge": "llm",
+      "missed_claims": [],
+      "hallucinated_claims": [],
+      "models": [
+        "gemini-3.5-flash-lite"
+      ],
+      "turns": 1,
+      "confidence": 1.0,
+      "input_tokens": 10055,
+      "output_tokens": 2456,
+      "cost_usd": null,
+      "seconds": 79.4,
+      "errors": [],
+      "success": true
+    },
+    {
+      "topic": "Multi-agent hallucination detection",
+      "hit_rate": 1.0,
+      "hallucination_rate": 0.0,
+      "judge": "llm",
+      "missed_claims": [],
+      "hallucinated_claims": [],
+      "models": [
+        "gemini-3.5-flash-lite"
+      ],
+      "turns": 1,
+      "confidence": 1.0,
+      "input_tokens": 10365,
+      "output_tokens": 2480,
+      "cost_usd": null,
+      "seconds": 60.6,
+      "errors": [],
+      "success": true
+    },
+    {
+      "topic": "GPT-4o pricing and capabilities",
+      "hit_rate": 0.0,
+      "hallucination_rate": 1.0,
+      "judge": "llm",
+      "missed_claims": [
+        "GPT-4o supports structured output"
+      ],
+      "hallucinated_claims": [
+        "GPT-4o is free"
+      ],
+      "models": [
+        "gemini-3.5-flash-lite"
+      ],
+      "turns": 1,
+      "confidence": 1.0,
+      "input_tokens": 11692,
+      "output_tokens": 1898,
+      "cost_usd": null,
+      "seconds": 85.2,
+      "errors": [],
+      "success": false
+    }
+  ]
+}

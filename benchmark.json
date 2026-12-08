@@ -1,0 +1,50 @@
+[
+  {
+    "topic": "2026 Enterprise RAG Adoption Status",
+    "expected_claims": [
+      "RAG adoption is growing in enterprise",
+      "vector databases are commonly used"
+    ],
+    "unsupported_claims": [
+      "RAG is being phased out"
+    ]
+  },
+  {
+    "topic": "MCP protocol overview",
+    "expected_claims": [
+      "MCP is a protocol for tool integration",
+      "MCP uses stdio or HTTP transport"
+    ],
+    "unsupported_claims": [
+      "MCP was created by Google"
+    ]
+  },
+  {
+    "topic": "LangGraph state management",
+    "expected_claims": [
+      "LangGraph uses TypedDict state",
+      "LangGraph supports conditional edges"
+    ],
+    "unsupported_claims": [
+      "LangGraph is a proprietary tool"
+    ]
+  },
+  {
+    "topic": "Multi-agent hallucination detection",
+    "expected_claims": [
+      "cross-referencing sources reduces hallucination"
+    ],
+    "unsupported_claims": [
+      "LLM self-verification is sufficient"
+    ]
+  },
+  {
+    "topic": "GPT-4o pricing and capabilities",
+    "expected_claims": [
+      "GPT-4o supports structured output"
+    ],
+    "unsupported_claims": [
+      "GPT-4o is free"
+    ]
+  }
+]

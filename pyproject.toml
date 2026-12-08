@@ -1,0 +1,9 @@
+[project]
+name = "veribrief"
+version = "1.0.0"
+description = "Multi-agent research brief generator with source-verified claims (LangGraph + MCP + Gemini)."
+requires-python = ">=3.10"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
